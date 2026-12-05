@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Test-only dependency updates: xUnit v3 4.0.2 → 4.0.4, bUnit 2.14.0 → 2.15.2. Version 1.7.2 (build 12).
 - Dependency updates: Markdig 1.4.0 → 1.6.0; Microsoft.Data.Sqlite.Core, Microsoft.AspNetCore.Components.Web,
   Microsoft.Extensions.Logging.Abstractions and Microsoft.Extensions.Logging.Debug 10.0.12 → 10.0.14; bUnit (tests only)
   2.11.3 → 2.14.0. Version 1.7.1 (build 11).
